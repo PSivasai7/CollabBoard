@@ -1,0 +1,2 @@
+Developed a full-stack collaborative platform enabling multiple users to code, draw, and communicate in real-time .
+It includes functionalites like real time code sychronization, interactive whiteboard, intergrated chat system, multi-user room support using React, Node.js, Socket.io, WebRTC and MongoDB 
